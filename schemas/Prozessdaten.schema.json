@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prozessdaten",
+  "description": "Gemeinsame Eigenschaften aller Prozessdaten",
+  "type": "object",
+  "properties": {
+    "agentenID": {
+      "type": "string",
+      "description": "Eindeutige Identifikation des Agenten",
+      "minLength": 1,
+      "description": "Eindeutige Identifikation des Agenten."
+    },
+    "zeitstempel": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Zeitpunkt der Erfassung der Prozessdaten."
+    },
+    "schemaVersion": {
+      "type": "string",
+      "description": "Version des Schemas, dem die vorliegenden Prozessdaten entsprechen."
+    }
+  },
+  "required": [
+    "agentenID",
+    "zeitstempel",
+    "schemaVersion"
+  ]
+}

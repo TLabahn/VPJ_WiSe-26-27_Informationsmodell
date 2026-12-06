@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AGVProzessdaten",
+  "description": "Zustandsmeldung eines AGV an die Prozesssteuerung.",
+  "allOf": [
+    {
+      "$ref": "Prozessdaten.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "werkstueckRFID": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "RFID des tatsächlich aufgenommenen Werkstücks (Puk). Null oder nicht vorhanden, wenn das AGV unbeladen ist."
+        },
+        "position": {
+          "$ref": "#/$defs/AGVPosition"
+        },
+        "fertigungsauftragsID": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "ID des Fertigungsauftrags, auf den sich der aktuelle Befehl bezieht, auch vor der Werkstückaufnahme. Null oder nicht vorhanden ohne Auftragsbezug."
+        },
+        "bestellauftragsID": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "ID des zum aktuellen Befehl gehörenden Bestellauftrags. Muss zum angegebenen Fertigungsauftrag passen. Null oder nicht vorhanden ohne Auftragsbezug."
+        },
+        "voraussichtlicheAbschlusszeit": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "Prognostizierter Endzeitpunkt des aktuellen Befehls. Null oder nicht vorhanden, wenn keine Prognose vorliegt."
+        },
+        "status": {
+          "$ref": "#/$defs/AGVStatus"
+        },
+        "ladestand": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Aktueller Batterieladestand des AGV in Prozent."
+        },
+        "erledigteTransporte": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Anzahl erfolgreich abgeschlossener Transportaufträge seit dem letzten Zurücksetzen des Zählers (Vorschlag)."
+        },
+        "auslastung": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Anteil der Zeit, in der das AGV mit der Ausführung von Transportaufträgen beschäftigt war, innerhalb eines festzulegenden Bezugszeitraums in Prozent (Vorschlag)."
+        },
+        "befehlsID": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Identifikation des aktuellen bzw. gemeldeten Befehls. Null oder nicht vorhanden ohne Befehlsbezug (Abstimmungsvorschlag)."
+        },
+        "befehlsstatus": {
+          "anyOf": [
+            { "$ref": "#/$defs/Befehlsstatus" },
+            { "type": "null" }
+          ],
+          "description": "Bearbeitungszustand des gemeldeten Befehls. Null oder nicht vorhanden, wenn kein Befehlsstatus vorliegt (Abstimmungsvorschlag)."
+        }
+      },
+      "required": ["position", "status", "ladestand"]
+    }
+  ],
+  "$defs": {
+    "AGVPosition": {
+      "type": "object",
+      "description": "Aktuelle Position des AGV als Knoten, Station oder vollständige Pose mit Kartenbezug.",
+      "properties": {
+        "knotenID": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Identifikation des Knotens, an dem sich das AGV befindet."
+        },
+        "stationsID": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Identifikation der Station, an der sich das AGV befindet."
+        },
+        "x": {
+          "type": "number",
+          "description": "X-Koordinate im festgelegten Koordinatensystem in Metern."
+        },
+        "y": {
+          "type": "number",
+          "description": "Y-Koordinate im festgelegten Koordinatensystem in Metern."
+        },
+        "theta": {
+          "type": "number",
+          "description": "Orientierung des AGV im festgelegten Koordinatensystem in Radiant."
+        },
+        "kartenID": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Identifikation der Karte, auf die sich die Koordinaten beziehen (Ergänzungsvorschlag)."
+        }
+      },
+      "anyOf": [
+        { "required": ["knotenID"] },
+        { "required": ["stationsID"] },
+        { "required": ["x", "y", "theta", "kartenID"] }
+      ]
+    },
+    "AGVStatus": {
+      "type": "string",
+      "description": "Aktueller Betriebszustand des AGV (Statuswerte gemäß Entwurf).",
+      "enum": [
+        "BEREIT",
+        "FÄHRT",
+        "KOLLISIONSVERMEIDUNG",
+        "BELÄDT",
+        "ENTLÄDT",
+        "LÄDT",
+        "NICHT_VERFÜGBAR"
+      ]
+    },
+    "Befehlsstatus": {
+      "type": "string",
+      "description": "Bearbeitungszustand eines Befehls (Statuswerte gemäß Abstimmungsvorschlag).",
+      "enum": ["ANGENOMMEN", "IN_AUSFÜHRUNG", "ABGESCHLOSSEN"]
+    }
+  }
+}

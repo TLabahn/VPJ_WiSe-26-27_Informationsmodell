@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="model" name="AGVProzessdaten">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1800" pageHeight="1200">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#40566b;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="462" height="325" as="geometry" />
+        </mxCell>
+        <mxCell id="c2h" value="AGVProzessdaten" style="rounded=0;fillColor=#dbeafe;strokeColor=#40566b;fontColor=#172b42;fontStyle=1;whiteSpace=wrap;html=0;" vertex="1" parent="c2">
+          <mxGeometry x="0" y="0" width="462" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c2b" value="werkstueckRFID: string | null [0..1]&#10;position: AGVPosition [1]&#10;fertigungsauftragsID: string | null [0..1]&#10;bestellauftragsID: string | null [0..1]&#10;voraussichtlicheAbschlusszeit: date-time | null [0..1]&#10;status: AGVStatus [1]&#10;ladestand: number [1]&#10;erledigteTransporte: integer [0..1]&#10;auslastung: number [0..1]&#10;befehlsID: string | null [0..1]&#10;befehlsstatus: Befehlsstatus | null [0..1]" style="text;strokeColor=none;fillColor=none;fontColor=#172b42;align=left;verticalAlign=top;spacingLeft=8;spacingTop=5;fontSize=12;whiteSpace=wrap;html=0;" vertex="1" parent="c2">
+          <mxGeometry x="0" y="45" width="462" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#40566b;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="602" y="40" width="334" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="c3h" value="AGVPosition" style="rounded=0;fillColor=#dbeafe;strokeColor=#40566b;fontColor=#172b42;fontStyle=1;whiteSpace=wrap;html=0;" vertex="1" parent="c3">
+          <mxGeometry x="0" y="0" width="334" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c3b" value="knotenID: string [0..1]&#10;stationsID: string [0..1]&#10;x: number [0..1]&#10;y: number [0..1]&#10;theta: number [0..1]&#10;kartenID: string [0..1]&#10;«bedingte Pflichtfelder: siehe Schema»" style="text;strokeColor=none;fillColor=none;fontColor=#172b42;align=left;verticalAlign=top;spacingLeft=8;spacingTop=5;fontSize=12;whiteSpace=wrap;html=0;" vertex="1" parent="c3">
+          <mxGeometry x="0" y="45" width="334" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#40566b;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1036" y="40" width="270" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="c4h" value="«enumeration»&#10;AGVStatus" style="rounded=0;fillColor=#dbeafe;strokeColor=#40566b;fontColor=#172b42;fontStyle=1;whiteSpace=wrap;html=0;" vertex="1" parent="c4">
+          <mxGeometry x="0" y="0" width="270" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c4b" value="BEREIT&#10;FÄHRT&#10;KOLLISIONSVERMEIDUNG&#10;BELÄDT&#10;ENTLÄDT&#10;LÄDT&#10;NICHT_VERFÜGBAR" style="text;strokeColor=none;fillColor=none;fontColor=#172b42;align=left;verticalAlign=top;spacingLeft=8;spacingTop=5;fontSize=12;whiteSpace=wrap;html=0;" vertex="1" parent="c4">
+          <mxGeometry x="0" y="45" width="270" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#40566b;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="485" width="270" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c5h" value="«enumeration»&#10;Befehlsstatus" style="rounded=0;fillColor=#dbeafe;strokeColor=#40566b;fontColor=#172b42;fontStyle=1;whiteSpace=wrap;html=0;" vertex="1" parent="c5">
+          <mxGeometry x="0" y="0" width="270" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c5b" value="ANGENOMMEN&#10;IN_AUSFÜHRUNG&#10;ABGESCHLOSSEN" style="text;strokeColor=none;fillColor=none;fontColor=#172b42;align=left;verticalAlign=top;spacingLeft=8;spacingTop=5;fontSize=12;whiteSpace=wrap;html=0;" vertex="1" parent="c5">
+          <mxGeometry x="0" y="45" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#40566b;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="485" width="270" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c6h" value="Prozessdaten" style="rounded=0;fillColor=#dbeafe;strokeColor=#40566b;fontColor=#172b42;fontStyle=1;whiteSpace=wrap;html=0;" vertex="1" parent="c6">
+          <mxGeometry x="0" y="0" width="270" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c6b" value="agentenID: string [1]&#10;zeitstempel: date-time [1]&#10;schemaVersion: string [1]" style="text;strokeColor=none;fillColor=none;fontColor=#172b42;align=left;verticalAlign=top;spacingLeft=8;spacingTop=5;fontSize=12;whiteSpace=wrap;html=0;" vertex="1" parent="c6">
+          <mxGeometry x="0" y="45" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="position" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40566b;endArrow=open;dashed=1;" edge="1" parent="1" source="c2" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40566b;endArrow=open;dashed=1;" edge="1" parent="1" source="c2" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="befehlsstatus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40566b;endArrow=open;dashed=1;" edge="1" parent="1" source="c2" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="allOf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#40566b;endArrow=block;endFill=0;" edge="1" parent="1" source="c2" target="c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

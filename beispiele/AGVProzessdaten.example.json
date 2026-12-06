@@ -1,0 +1,18 @@
+{
+  "agentenID": "AGV_01",
+  "zeitstempel": "2026-12-06T14:30:00Z",
+  "schemaVersion": "1.0.0",
+  "werkstueckRFID": "RFID_12345",
+  "position": {
+    "knotenID": "K_05"
+  },
+  "fertigungsauftragsID": "FA_001",
+  "bestellauftragsID": "BA_001",
+  "voraussichtlicheAbschlusszeit": "2026-12-06T14:35:00Z",
+  "status": "FÄHRT",
+  "ladestand": 85,
+  "erledigteTransporte": 12,
+  "auslastung": 65.5,
+  "befehlsID": "B_001",
+  "befehlsstatus": "IN_AUSFÜHRUNG"
+}
