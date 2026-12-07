@@ -1,0 +1,330 @@
+<mxfile host="Electron" compressed="false">
+  <diagram id="bdd-prozesssteuerung" name="BDD – Prozesssteuerung">
+    <mxGraphModel dx="2475" dy="1447" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2240" pageHeight="2020" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="shape=rectangle;rounded=0;fillColor=none;strokeColor=#405269;strokeWidth=1.6;connectable=0;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="1980" width="2200" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="frame_header" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;size=0.035;direction=east;whiteSpace=wrap;html=1;fillColor=#edf2f7;strokeColor=#405269;strokeWidth=1.5;align=left;spacingLeft=15;fontSize=15;fontColor=#233448;connectable=0;" value="&lt;b&gt;bdd&lt;/b&gt; [Block] Übergeordnete Prozesssteuerung [Systemarchitektur]" vertex="1">
+          <mxGeometry height="38" width="660" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;letter-spacing:1px;color:#516981&quot;&gt;01  SYSTEMSTRUKTUR&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="2100" x="70" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;letter-spacing:1px;color:#516981&quot;&gt;02  AGENTENTYPEN UND SERVICES&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="2100" x="65" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;letter-spacing:1px;color:#516981&quot;&gt;03  AUFTRAGSDATEN&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="780" x="65" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;letter-spacing:1px;color:#516981&quot;&gt;04  STATIONSTYPEN&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="1270" x="890" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#405269;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:448px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e9eff6;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Übergeordnete Prozesssteuerung&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="67" width="450" x="895" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="web" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#526477;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:318px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#eef2f6;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Weboberfläche&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #526477;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;bestellauftragErstellen()&lt;br/&gt;bestellauftragSpeichern()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #526477;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;datenbank : Datenbank [1]&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="166" width="320" x="70" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#526477;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse: collapse; width: 353px; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: rgb(32, 48, 64);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;background-color: rgb(238, 242, 246); text-align: center; padding: 7px 5px 8px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Datenbank&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top: 1px solid rgb(82, 100, 119); padding: 5px 9px 7px; vertical-align: top; background-color: rgb(255, 255, 255);&quot;&gt;&lt;div style=&quot;font-size: 11px; text-align: center; color: rgb(80, 99, 118); font-style: italic; line-height: 15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;bestellaufträge : Bestellauftrag [0..*]&lt;br&gt;fertigungsaufträge : Fertigungsauftrag [0..*]&lt;br&gt;prozessdaten : Prozessdaten [0..*]&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="156" width="355" x="455" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="control" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#526477;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse: collapse; width: 333px; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: rgb(32, 48, 64);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;background-color: rgb(238, 242, 246); text-align: center; padding: 7px 5px 8px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Steuerzentrale&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top: 1px solid rgb(82, 100, 119); padding: 5px 9px 7px; vertical-align: top; background-color: rgb(255, 255, 255);&quot;&gt;&lt;div style=&quot;font-size: 11px; text-align: center; color: rgb(80, 99, 118); font-style: italic; line-height: 15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;prozessdatenAbfragen()&lt;br&gt;prozessdatenBereitstellen()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top: 1px solid rgb(82, 100, 119); padding: 5px 9px 7px; vertical-align: top; background-color: rgb(255, 255, 255);&quot;&gt;&lt;div style=&quot;font-size: 11px; text-align: center; color: rgb(80, 99, 118); font-style: italic; line-height: 15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;datenbank : Datenbank [1]&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="166" width="335" x="880" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="mas" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#405269;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:848px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e9eff6;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Multiagentensystem&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #405269;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;parts&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;auftragsplanung : Auftragsplanungsagent [1]&lt;br/&gt;kommissionierung : Kommissionierungsagent [1]&lt;br/&gt;werkstücke : Werkstück-Agent [0..*]&lt;br/&gt;raumschiffe : AGV-Agent [4]&lt;br/&gt;stationen : Stationsagent [5]&lt;br/&gt;{je 1 Asteroidengürtel, Mars, Venus, Erde und Jupiter}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="191" width="850" x="1310" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="agent" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#396b78;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:398px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e4f0f3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block» {abstract}&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;&lt;i&gt;Agent&lt;/i&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;datenbank : Datenbank [1]&lt;br/&gt;prozessdaten : Prozessdaten [0..*]&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="120" width="400" x="920" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="plan" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#396b78;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e4f0f3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Auftragsplanungsagent&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;bestellaufträgePrüfen()&lt;br/&gt;fertigungsaufträgeErstellen(&lt;br/&gt;  auftrag : Bestellauftrag)&lt;br/&gt;fertigungsaufträgeSpeichern()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;prozessdaten :&lt;br/&gt;&amp;nbsp;&amp;nbsp;Auftragsplanungs-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Agent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="246" width="340" x="70" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="pick" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#396b78;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e4f0f3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Kommissionierungsagent&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückZuordnen(auftrag : Fertigungsauftrag)&lt;br/&gt;werkstückAusschleusen(werkstück : Werkstück-Agent)&lt;br/&gt;auftragAbschließen(auftrag : Fertigungsauftrag)&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;eingangslager : Asteroidengürtel [1]&lt;br/&gt;endlager : Erde [1]&lt;br/&gt;prozessdaten :&lt;br/&gt;&amp;nbsp;&amp;nbsp;Kommissionierungs-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Agent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="274" width="340" x="460" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="work" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#396b78;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e4f0f3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Werkstück-Agent&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Werkstückrepräsentation · Puk mit RFID-Chip&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;values&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;rfid : String&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;fertigungsauftrag : Fertigungsauftrag [0..1]&lt;br/&gt;transportanbieter : AGV-Agent [0..*]&lt;br/&gt;stationsanbieter : Werkstückstationsagent [0..*]&lt;br/&gt;prozessdaten : Werkstück-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Agent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;nächstenSchrittErmitteln()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="274" width="340" x="850" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="agv" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#396b78;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e4f0f3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;AGV-Agent&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Raumschiff&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückTransportieren(&lt;br/&gt;  werkstück : Werkstück-Agent,&lt;br/&gt;  ziel : Werkstückstationsagent)&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #396b78;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;ladeanbieter : Jupiter [1]&lt;br/&gt;prozessdaten : AGV-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Agent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="229" width="340" x="1240" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="station" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block» {abstract}&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;&lt;i&gt;Stationsagent&lt;/i&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;prozessdaten : Stations-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Agent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="126" width="340" x="1630" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="order" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:308px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Bestellauftrag&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #8a7350;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;values&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;bestellauftragsID : String&lt;br/&gt;status : String&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="119" width="310" x="70" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="job" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:373px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Fertigungsauftrag&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #8a7350;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;values&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;fertigungsauftragsID : String&lt;br/&gt;priorität : Integer&lt;br/&gt;bearbeitungszeit : Duration&lt;br/&gt;status : String&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #8a7350;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;stationen : Werkstückstationsagent [1..*]&lt;br/&gt;{ordered}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="218" width="375" x="465" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="parameter" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse: collapse; width: 398px; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: rgb(32, 48, 64);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;background-color: rgb(245, 239, 227); text-align: center; padding: 7px 5px 8px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block» {abstract}&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;&lt;i&gt;Prozessdaten&lt;/i&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top: 1px solid rgb(138, 115, 80); padding: 5px 9px 7px; vertical-align: top; background-color: rgb(255, 255, 255);&quot;&gt;&lt;div style=&quot;font-size: 11px; text-align: center; color: rgb(80, 99, 118); font-style: italic; line-height: 15px;&quot;&gt;values&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;agentenID : String&lt;br/&gt;zeitstempel : DateTime&lt;br/&gt;schemaVersion : String&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="140" width="400" x="920" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="workstation" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:338px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block» {abstract}&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;&lt;i&gt;Werkstückstationsagent&lt;/i&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;prozessdaten :&lt;br/&gt;&amp;nbsp;&amp;nbsp;Werkstückstations-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Stationsagent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="145" width="340" x="1270" y="1033" as="geometry" />
+        </mxCell>
+        <mxCell id="jupiter" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:258px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Jupiter&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Ladestation · Wasserstoff&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;agvLaden(agv : AGV-Agent)&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;references&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;prozessdaten :&lt;br/&gt;&amp;nbsp;&amp;nbsp;Jupiter-Prozessdaten [0..*]&lt;br/&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;{redefines Stationsagent::prozessdaten}&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="209" width="260" x="1900" y="1033" as="geometry" />
+        </mxCell>
+        <mxCell id="asteroid" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:233px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Asteroidengürtel&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Eingangslager · Bergbau&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückEinlagern()&lt;br/&gt;werkstückAuslagern()&lt;br/&gt;werkstückBearbeiten()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="154" width="235" x="880" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="mars" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:233px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Mars&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Fertigungsstation&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückBearbeiten()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="118" width="235" x="1135" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="venus" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:233px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Venus&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Fertigungsstation&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückBearbeiten()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="118" width="235" x="1390" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="earth" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:233px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Erde&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:16px;color:#4e6173;&quot;&gt;Endlager&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border-top:1px solid #527761;padding:5px 9px 7px 9px;vertical-align:top;background-color:#ffffff;&quot;&gt;&lt;div style=&quot;font-size:11px;text-align:center;color:#506376;font-style:italic;line-height:15px;&quot;&gt;operations&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:18px;&quot;&gt;werkstückEinlagern()&lt;br/&gt;werkstückAuslagern()&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="136" width="235" x="1645" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="charger" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#527761;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:258px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#e8f1e9;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Ladestation&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="63" width="260" x="1900" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_web" edge="1" parent="1" source="sys" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=0.15;exitY=1;entryX=0.5;entryY=0;" target="web" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="962.5" y="194" />
+              <mxPoint x="230" y="194" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult_web" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="1" vertex="1">
+          <mxGeometry height="13" width="26" x="238" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_db" edge="1" parent="1" source="sys" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=0.375;exitY=1;entryX=0.5;entryY=0;" target="db" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1063.75" y="204" />
+              <mxPoint x="632.5" y="204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult_db" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="1" vertex="1">
+          <mxGeometry height="13" width="26" x="640.5" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_control" edge="1" parent="1" source="sys" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=0.625;exitY=1;entryX=0.5;entryY=0;" target="control" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1176.25" y="214" />
+              <mxPoint x="1047.5" y="214" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult_control" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="1" vertex="1">
+          <mxGeometry height="13" width="26" x="1055.5" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_mas" edge="1" parent="1" source="sys" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" target="mas" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1277.5" y="204" />
+              <mxPoint x="1735" y="204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult_mas" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="1" vertex="1">
+          <mxGeometry height="13" width="26" x="1743" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_plan" edge="1" parent="1" source="plan" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="agent" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="603" />
+              <mxPoint x="1120" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pick" edge="1" parent="1" source="pick" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="agent" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="603" />
+              <mxPoint x="1120" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_work" edge="1" parent="1" source="work" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="agent" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="603" />
+              <mxPoint x="1120" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_agv" edge="1" parent="1" source="agv" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="agent" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="603" />
+              <mxPoint x="1120" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_station" edge="1" parent="1" source="station" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="agent" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1800" y="603" />
+              <mxPoint x="1120" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="station_gen_workstation" edge="1" parent="1" source="workstation" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="station" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="995" />
+              <mxPoint x="1800" y="995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="station_gen_jupiter" edge="1" parent="1" source="jupiter" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="station" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2030" y="995" />
+              <mxPoint x="1800" y="995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workstation_gen_asteroid" edge="1" parent="1" source="asteroid" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="workstation" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="997.5" y="1204" />
+              <mxPoint x="1440" y="1204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workstation_gen_mars" edge="1" parent="1" source="mars" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="workstation" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1252.5" y="1204" />
+              <mxPoint x="1440" y="1204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workstation_gen_venus" edge="1" parent="1" source="venus" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="workstation" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1507.5" y="1204" />
+              <mxPoint x="1440" y="1204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workstation_gen_earth" edge="1" parent="1" source="earth" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="workstation" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1762.5" y="1204" />
+              <mxPoint x="1440" y="1204" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jupiter_charger" edge="1" parent="1" source="jupiter" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="charger" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="charger_count" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=13;connectable=0;" value="2" vertex="1">
+          <mxGeometry height="20" width="70" x="2041" y="1273" as="geometry" />
+        </mxCell>
+        <mxCell id="order_job" edge="1" parent="1" source="order" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;startSize=12;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.29;" target="job" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order_count" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="1" vertex="1">
+          <mxGeometry height="17" width="24" x="383" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="job_count" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;fontSize=12;connectable=0;" value="0..*" vertex="1">
+          <mxGeometry height="17" width="40" x="423" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="order_note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:12px;color:#596b7d;&quot;&gt;0..* Fertigungsaufträge: Vor der Planung kann&lt;br/&gt;ein Bestellauftrag noch ohne Fertigungsauftrag sein.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="46" width="360" x="70" y="1155" as="geometry" />
+        </mxCell>
+        <mxCell id="data_note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:12px;color:#596b7d;&quot;&gt;«comment»&lt;br/&gt;Die Stationsliste ist geordnet. Die Bearbeitungszeit ist zunächst ein Attribut des Fertigungsauftrags. Pro Werkstück wird höchstens ein aktiver Fertigungsauftrag angenommen.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="106" width="375" x="465" y="1254" as="geometry" />
+        </mxCell>
+        <mxCell id="soa_note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;color:#405269;&quot;&gt;&lt;b&gt;SOA:&lt;/b&gt; Die Operationen der AGV- und konkreten Stationsagenten sind angebotene Services; mögliche Serviceanbieter stehen unter references. Auswahl und Bindung der Services bleiben offen. &lt;b&gt;Notation:&lt;/b&gt; ◆ Komposition · △ Generalisierung · parts = Teilstruktur · references = typisierte Referenzen · values = Attribute. Agenten speichern ihre Prozessdaten in der Datenbank.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="46" width="2090" x="70" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;letter-spacing:1px;color:#516981&quot;&gt;05  AGENTENSPEZIFISCHE PROZESSDATEN&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="2100" x="65" y="1415" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_plan" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:378px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Auftragsplanungs-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="70" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_pick" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:378px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Kommissionierungs-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="475" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_work" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:343px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Werkstück-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="345" x="880" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_agv" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:318px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;AGV-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="320" x="1250" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_station" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:563px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block» {abstract}&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;&lt;i&gt;Stations-Prozessdaten&lt;/i&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="565" x="1595" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_workstation" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;width:378px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#203040;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;background-color:#f5efe3;text-align:center;padding:7px 5px 8px 5px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Werkstückstations-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="1420" y="1830" as="geometry" />
+        </mxCell>
+        <mxCell id="pd_jupiter" parent="1" style="rounded=0;html=1;whiteSpace=wrap;overflow=fill;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#8a7350;strokeWidth=1.5;fontFamily=Helvetica;fontSize=13;fontColor=#203040;" value="&lt;table cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse: collapse; width: 333px; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: rgb(32, 48, 64);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;background-color: rgb(245, 239, 227); text-align: center; padding: 7px 5px 8px;&quot;&gt;&lt;div style=&quot;font-size:12px;line-height:15px;&quot;&gt;«block»&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;line-height:21px;&quot;&gt;Ladestations-Prozessdaten&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="62" width="335" x="1825" y="1830" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_pd_plan" edge="1" parent="1" source="pd_plan" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="parameter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1645" />
+              <mxPoint x="1120" y="1645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_pick" edge="1" parent="1" source="pd_pick" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="parameter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="1645" />
+              <mxPoint x="1120" y="1645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_work" edge="1" parent="1" source="pd_work" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="parameter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1052.5" y="1645" />
+              <mxPoint x="1120" y="1645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_agv" edge="1" parent="1" source="pd_agv" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="parameter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="1645" />
+              <mxPoint x="1120" y="1645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_station" edge="1" parent="1" source="pd_station" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="parameter" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1877.5" y="1645" />
+              <mxPoint x="1120" y="1645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_workstation" edge="1" parent="1" source="pd_workstation" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="pd_station" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1610" y="1785" />
+              <mxPoint x="1877.5" y="1785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_pd_jupiter" edge="1" parent="1" source="pd_jupiter" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#465b70;strokeWidth=1.5;fontSize=12;fontColor=#26374a;labelBackgroundColor=#ffffff;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="pd_station" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1992.5" y="1785" />
+              <mxPoint x="1877.5" y="1785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pd_note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Helvetica;fontSize=14;fontColor=#26374a;spacing=0;connectable=0;" value="&lt;span style=&quot;font-size:13px;color:#405269;&quot;&gt;&lt;b&gt;«comment»&lt;/b&gt;&lt;br/&gt;Die spezialisierten Prozessdatentypen erben die gemeinsamen Metadaten. Die Referenz &lt;i&gt;prozessdaten&lt;/i&gt; wird je Agententyp durch {redefines} typisiert. Die konkreten Prozessdatenfelder, JSON-Schemas, MQTT-Topics und SQL-Speicherstruktur werden separat spezifiziert. [0..*] lässt eine Historisierung offen.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="86" width="1250" x="70" y="1790" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
